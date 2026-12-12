@@ -1,0 +1,136 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    color: #222;
+    border: 1px solid #ddd;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+form {
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    font-size: 15px;
+}
+
+.error {
+    display: block;
+    min-height: 16px;
+    margin-top: 4px;
+    color: red;
+}
+
+button {
+    padding: 9px 15px;
+    border: 1px solid #333;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+#message {
+    text-align: center;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.success {
+    color: green;
+}
+
+.failure {
+    color: red;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #999;
+    text-align: left;
+}
+
+th {
+    background-color: #eee;
+}
+
+.edit-btn {
+    margin-right: 5px;
+    background-color: #555;
+}
+
+.delete-btn {
+    background-color: #a32626;
+    border-color: #a32626;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    th, td {
+        padding: 7px;
+        font-size: 13px;
+    }
+}

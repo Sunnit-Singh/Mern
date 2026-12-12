@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>User Management System</h1>
+
+      <form id="userForm">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" id="name" placeholder="Enter name" />
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label>Age</label>
+          <input type="number" id="age" placeholder="Enter age" />
+          <small class="error" id="ageError"></small>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="text" id="email" placeholder="Enter email" />
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+          <label>City</label>
+          <input type="text" id="city" placeholder="Enter City" />
+        </div>
+        <small class="error" id="cityError"></small>
+
+        <div class="form-button">
+          <button type="submit" id="submitBtn">Add User</button>
+
+          <button type="button" id="cancelBtn" hidden>Cancel Edit</button>
+        </div>
+      </form>
+
+      <p id="message"></p>
+
+      <h2>User List</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+            <th>City</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="userTableBody"></tbody>
+      </table>
+      <p id="emptyMessage">No User Found.Add your first user above</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
